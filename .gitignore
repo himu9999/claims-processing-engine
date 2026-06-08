@@ -1,0 +1,14 @@
+# IDE Folders
+.idea/
+*.iml
+.vscode/
+
+# Build Folders
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# OS Files
+.DS_Store
+Thumbs.db
